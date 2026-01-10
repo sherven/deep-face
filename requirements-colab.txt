@@ -9,3 +9,4 @@ scipy==1.4.1
 colorama
 tensorflow-gpu==2.4.0
 tf2onnx==1.9.3
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
