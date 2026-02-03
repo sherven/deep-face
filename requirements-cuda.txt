@@ -10,3 +10,4 @@ colorama
 tensorflow-gpu==2.4.0
 pyqt5
 tf2onnx==1.9.3
+protobuf>=6.33.5 # not directly required, pinned by Snyk to avoid a vulnerability
